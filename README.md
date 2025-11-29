@@ -20,8 +20,8 @@ Application d'apprentissage de l'algorithmique pour débutants.
 ### Backend (Django)
 ```bash
 # Cloner le repository
-git clone https://github.com/votre-username/algo-learning-app.git
-cd algo-learning-app
+git clone https://github.com/rahmanjiagupmun-nnar/algo-learning.git
+cd algo-learning
 
 # Créer et activer l'environnement virtuel
 cd backend
@@ -79,7 +79,7 @@ Le frontend sera accessible sur http://localhost:3000
 ## 🗂️ Structure du Projet
 
 
-algo-learning-app/
+algo-learning/
 ├── backend/              # API Django
 │   ├── algo_backend/     # Configuration Django
 │   ├── users/            # App gestion utilisateurs
